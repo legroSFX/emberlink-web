@@ -1,0 +1,9 @@
+AddType application/wasm .wasm
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE application/wasm application/javascript text/html application/octet-stream
+</IfModule>
+<IfModule mod_headers.c>
+<FilesMatch "\.(pck|wasm|js)$">
+Header set Cache-Control "public, max-age=3600, must-revalidate"
+</FilesMatch>
+</IfModule>
