@@ -126,7 +126,7 @@ var t=T[l]||T.en,tip=document.getElementById('emb-tip'),f=document.getElementByI
 if(l==='ar'||l==='ur')tip.dir='rtl';tip.textContent=t[i];
 var a=setInterval(function(){if(!tip.isConnected){clearInterval(a);return;}tip.style.opacity=0;setTimeout(function(){i=(i+1)%t.length;tip.textContent=t[i];tip.style.opacity=1;},350);},4500);
 var b=setInterval(function(){if(!f.isConnected){clearInterval(b);return;}if(n.style.display==='block'){box.style.display='none';return;}
-var v=pr.hasAttribute('value')&&pr.max>0?Math.min(1,pr.value/pr.max):0;f.style.width=(v*100)+'%';p.textContent=Math.floor(v*100)+'%';f.className=v>=1?'full':'';},120);})();</script><script>(function(){var V={"index.pck": "957b2c33576190ad", "index.wasm": "fc74679e3b97f768"},N='emberlink-dosyalar',F=window.fetch.bind(window);if(!window.caches||!window.isSecureContext)return;
+var v=pr.hasAttribute('value')&&pr.max>0?Math.min(1,pr.value/pr.max):0;f.style.width=(v*100)+'%';p.textContent=Math.floor(v*100)+'%';f.className=v>=1?'full':'';},120);})();</script><script>(function(){var V={"index.pck": "91b2293d389f9292", "index.wasm": "fc74679e3b97f768"},N='emberlink-dosyalar',F=window.fetch.bind(window);if(!window.caches||!window.isSecureContext)return;
 var ios=/iPhone|iPad|iPod/i.test(navigator.userAgent)||(navigator.maxTouchPoints>1&&/Mac/.test(navigator.platform));
 function put(k,r){return caches.open(N).then(function(c){return c.put(k,r);}).catch(function(){});}
 window.fetch=function(u,o){var m=/(?:^|\/)(index\.(?:pck|wasm))$/.exec(typeof u==='string'?u:'');if(!m||!V[m[1]])return F(u,o);var k=u+'?v='+V[m[1]];
@@ -134,7 +134,7 @@ return caches.open(N).then(function(c){return c.match(k);}).catch(function(){}).
 return F(k,o).then(function(r){if(r.ok&&r.status===200){if(!ios)put(k,r.clone());else setTimeout(function(){F(k,{cache:'only-if-cached',mode:'same-origin'}).then(function(x){if(x.ok)put(k,x);}).catch(function(){});},45000);}return r;});});};
 caches.open(N).then(function(c){return c.keys().then(function(ks){ks.forEach(function(q){var ok=Object.keys(V).some(function(n){return q.url.slice(-(n+'?v='+V[n]).length)===n+'?v='+V[n];});if(!ok)c.delete(q);});});}).catch(function(){});})();</script><script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":74927048,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":74815732,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
